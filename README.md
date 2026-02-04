@@ -13,7 +13,7 @@ bun install
 To build Docker image:
 
 ```bash
-docker build -t bun-bullmq-monorepo-test -f ./apps/worker/Dockerfile .
+docker build -t bun-bullmq-no-monorepo-test -f ./Dockerfile .
 ```
 
 This project was created using `bun init` in bun v1.3.8. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
